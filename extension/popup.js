@@ -1,7 +1,7 @@
 // PageChat popup logic
 // ─────────────────────────────────────────────────────────────
 // Change this one line after deploying (e.g. "https://pagechat-backend.onrender.com")
-const API = "http://127.0.0.1:8000";
+const API = "https://pagechat-bp2d.onrender.com";
 // ─────────────────────────────────────────────────────────────
 
 const chatLog     = document.getElementById("chatLog");
